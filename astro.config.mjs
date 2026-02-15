@@ -10,10 +10,6 @@ export default defineConfig({
   //Deploy normal project
   base: '/project-488/',
   site: 'https://dominicnikolai.github.io/project-488/'
-
-  // base: '/20-projects-with-css/',
-  // site: 'https://20essentials.github.io/20-projects-with-css/'
-
   //Localhost
   // site: 'http://localhost:4321/'
 });
